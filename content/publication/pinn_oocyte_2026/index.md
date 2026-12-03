@@ -1,5 +1,5 @@
 ---
-title: PINN-based functional inference in size-structured population models: Application to fish oogenesis
+title: "PINN-based functional inference in size-structured population models: Application to fish oogenesis"
 authors:
 - Louis Fostier
 - Manon Lesage
